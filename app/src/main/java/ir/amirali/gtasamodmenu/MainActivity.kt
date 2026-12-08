@@ -1,6 +1,6 @@
 package ir.amirali.gtasamodmenu
 
-import android.app.Activity
+import androidx.activity.ComponentActivity
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
@@ -13,7 +13,7 @@ import android.widget.Toast
 import androidx.activity.result.contract.ActivityResultContracts
 import android.graphics.Color
 
-class MainActivity : Activity() {
+class MainActivity : ComponentActivity() {
     private val prefs by lazy { getSharedPreferences("settings", MODE_PRIVATE) }
     private var folderUri: Uri? = null
     private lateinit var folderLabel: TextView
